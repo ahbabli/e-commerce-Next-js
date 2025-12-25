@@ -1,3 +1,4 @@
+import {z} from "zod";
 export type ProductType = {
     id: string | number;
     name: string;
@@ -17,3 +18,5 @@ export type CartItemType = ProductType & {
 };
 
 export type CartItemsType = CartItemType[]
+
+export const shippingFormSchema = z.object

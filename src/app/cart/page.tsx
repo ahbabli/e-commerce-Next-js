@@ -137,13 +137,13 @@ const CartPage = () => {
                   </div>
                   {/* ITEMS */}
                   <div className="flex flex-col justify-between">
-                    <div className="">
-                      <p className="">{item.name}</p>
-                      <p className="">Quantity:{" "}{item.quantity}</p>
-                      <p className="">Size:{" "} <span className="uppercase">{item.selectedSize}</span> </p>
-                      <p className="">Color:{" "}{item.selectedColor}</p>
+                    <div className="flex flex-col gap-1">
+                      <p className="text-sm font-medium">{item.name}</p>
+                      <p className="text-xs text-gray-500">Quantity :{" "}{item.quantity}</p>
+                      <p className="text-xs text-gray-500">Size :{" "} <span className="uppercase">{item.selectedSize}</span> </p>
+                      <p className="text-xs text-gray-500">Color :{" "}{item.selectedColor}</p>
                     </div>
-                    <p className="font-medium">{item.price}</p>
+                    <p className="font-medium">${item.price.toFixed(2)}</p>
                   </div>
                 </div>
                 {/* DELETE BUTTON  */}
@@ -163,7 +163,7 @@ const CartPage = () => {
           )}
         </div>
         {/* details  */}
-        <div className="w-full lg:w-5/12 shadow-lg border-1 border-gray-100 p-8 rounded-lg flex flex-col gap-8">
+        <div className="w-full lg:w-5/12 shadow-lg border-1 border-gray-100 p-8 rounded-lg flex flex-col gap-8 h-max">
           <h1 className="font-semibold">Cart Details</h1>
           <div className="flex flex-col gap-4">
             <div className="flex justify-between text-sm">
